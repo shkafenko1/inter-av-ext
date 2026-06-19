@@ -1,4 +1,4 @@
-const currencySelect = document.getElementsById("curr")
+const currencySelect = document.getElementById("curr")
 
 getCurrency = async () => {
     const result = await browser.storage.local.get("currency")

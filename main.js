@@ -2,7 +2,7 @@
   console.log("AV.BY Currency Converter content script started");
 
   const result = await browser.storage.local.get("currency");
-  const currency = result.currency || "USD";
+  const currency = result.currency || "usd";
 
   const badge = document.createElement("div");
   badge.textContent = `Extension works. Selected currency: ${currency}`;

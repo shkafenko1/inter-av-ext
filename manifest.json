@@ -23,7 +23,7 @@
         "https://av.by/*"
       ],
       "js": [
-        "content.js"
+        "main.js"
       ]
     }
   ],

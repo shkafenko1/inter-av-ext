@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "InterAV",
+  "version": "0.1.0",
+  "description": "Показывает рядом с ценами на av.by эквивалент в выбранной валюте.",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "action": {
+    "default_title": "InterAV",
+    "default_popup": "popup/popup.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://av.by/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://av.by/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "avby-currency-converter@local.dev"
+    }
+  }
+}
